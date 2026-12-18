@@ -29666,9 +29666,10 @@
       "tactics",
       "things",
       "zoneAffixes",
+      "zoneCharas",
       "zones"
     ],
-    "contentHash": "ae3e6ad2aad1ff4faf1a1dc75158b4b08ad9833589dd9050f4a57913e36ce626",
+    "contentHash": "53112df1cf4cb0b58802ac322c69f340b59082d62cd106e8abf7475a2b7b856b",
     "featModifier": true
   },
   {
@@ -29858,9 +29859,10 @@
       "tactics",
       "things",
       "zoneAffixes",
+      "zoneCharas",
       "zones"
     ],
-    "contentHash": "4699a6845ce3a4ffce6177857ac2635e69f21ce1ad8c1b750fd2978cd9954f85",
+    "contentHash": "2da2839374deaee14a8cf743787b0235123e25bda81afa7a4bdbd57179945e70",
     "featModifier": true
   }
 ]
