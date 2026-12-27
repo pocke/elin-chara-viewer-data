@@ -30297,9 +30297,10 @@
       "zones"
     ],
     "extraTables": [
-      "zoneCharas"
+      "zoneCharas",
+      "zoneThings"
     ],
-    "contentHash": "6aed2b65eb302d1d42111650b15213339940172d206037dcbc822c1ff433f797",
+    "contentHash": "ca083e9d8656c285c25359e5c2c55c36a7a8ffe2d2f7cd43571216def0f756d8",
     "featModifier": true
   },
   {
@@ -30495,9 +30496,10 @@
       "zones"
     ],
     "extraTables": [
-      "zoneCharas"
+      "zoneCharas",
+      "zoneThings"
     ],
-    "contentHash": "4b5f1fde63ccb95a5595692a47ee70b1571c07f44fcc55e7aa0b82e05ee8987c",
+    "contentHash": "544379a7c84dc35569dcdfda679e4be60478c712122052419d650f6037b5330e",
     "featModifier": true
   }
 ]
